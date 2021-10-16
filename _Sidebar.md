@@ -1,15 +1,7 @@
 * [[Home]]
 * [[How does Kaptive work?]]
-* [How to run and interpret - quick version (for the impatient)](#how-to-run-and-interpret---quick-version-for-the-impatient)
-* [Installation](#installation)
-* [Input files](#input-files)
-* [Standard output](#standard-output)
-    * [Basic](#basic)
-    * [Verbose](#verbose)
-* [Output files](#output-files)
-    * [Summary table](#summary-table)
-    * [JSON](#json)
-    * [Locus matching sequences](#locus-matching-sequences)
+* [[Installation]]
+* [[How to run]]
 * [Example results and interpretation](#example-results-and-interpretation)
     * [Very close match](#very-close-match)
     * [More distant match](#more-distant-match)
