@@ -2,11 +2,7 @@
 * [[How does Kaptive work?]]
 * [[Installation]]
 * [[How to run]]
-* [Example results and interpretation](#example-results-and-interpretation)
-    * [Very close match](#very-close-match)
-    * [More distant match](#more-distant-match)
-    * [Broken assembly](#broken-assembly)
-    * [Poor match](#poor-match)
+* [[Interpreting the results]]
 * [Advanced options](#advanced-options)
 * [SLURM jobs](#slurm-jobs)
 * [Databases distributed with Kaptive](#databases-distributed-with-kaptive)
