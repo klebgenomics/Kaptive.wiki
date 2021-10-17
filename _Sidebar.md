@@ -4,4 +4,4 @@
 * [[How to run]]
 * [[Interpreting the results]]
 * [[Databases distributed with Kaptive]]
-* [FAQs](#faqs)
+* [[FAQs]]
