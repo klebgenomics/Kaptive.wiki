@@ -51,7 +51,7 @@ Read more about the O locus and its classification here: [The diversity of _Kleb
 Find out about the genetic determinants of O1 and O2 (sub)types here: [Molecular basis for the structural diversity in serogroup O2-antigen polysaccharides in _Klebsiella pneumoniae_](https://pubmed.ncbi.nlm.nih.gov/29602878/).
 
 Database versions:
-* Kaptive v0.4.0 and above include the original version of the _Klebsiella_ O locus database, as described in [Wick, R. et al. J Clin Microbiol (2019).](http://jcm.asm.org/content/56/6/e00197-18)
+* Kaptive v0.4.0 and above include the original version of the _Klebsiella_ O locus database, as described in [Wick, R. et al. J Clin Microbiol 2019](http://jcm.asm.org/content/56/6/e00197-18).
 * Kaptive v2.0 (COMING SOON) and above include a novel O locus reference (O1/O2v3) and updated 'Extra genes' for prediction of O1 and O2 antigen (sub)types, as shown in the table below and described in Lam, M.M.C et al. 2021. Kaptive 2.0: updated capsule and LPS locus typing for the _Klebsiella pneumoniae_ species complex. _In prep._
 
 Genetic determinants of O1 and O2 outer LPS antigens as reported in Kaptive:
