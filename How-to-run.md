@@ -44,7 +44,8 @@ Using the `-a` (or `--assembly`) argument, you must provide one or more FASTA fi
 Using the `-k` (or `--k_refs`) argument, you must provide a Genbank file containing one record for each known locus.
 
 This input Genbank has the following requirements:
-* The `source` feature must contain a `note` qualifier which begins with a label such as 'K locus:'. Whatever follows is used as the locus name. The label is automatically determined, and any consistent label ending in a colon will work. However, the user can specify exactly which label to use with `--locus_label`, if desired.
+* The `source` feature must contain a `note` qualifier which begins with a label such as 'K locus:'. Whatever follows is used as the locus name and reported as the 'Best match locus' in the Kaptive output. The label is automatically determined, and any consistent label ending in a colon will work. However, the user can specify exactly which label to use with `--locus_label`, if desired.
+* The `source` feature may optionally contain a `note` qualifier which begins with a label such as 'K type:' that specifies the serotype (phenotype) associated with the locus (where this is known). In cases where only some loci are asociated with known serotypes we recommend adding a `note` such as 'K type: unknown'. If no 'type' notes are specified for any loci, Kaptive will report 'unknown' as the 'Best match type'.
 * Any locus gene should be annotated as `CDS` features. All `CDS` features will be used and any other type of feature will be ignored.
 * If the gene has a name, it should be specified in a `gene` qualifier. This is not required, but if absent the gene will only be named using its numbered position in the locus.
 
