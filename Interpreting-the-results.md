@@ -61,7 +61,9 @@ Here is a case where our assembly matched a known K locus well (high coverage an
 
 In cases like this, it may be worth examining in more detail outside of Kaptive. For this example, such an examination may have revealed that the assembly was poor (broken into many small pieces) and the _manB_ gene happened to be split between two contigs. So the _manB_ gene isn't really missing, it's just broken in two. If that were the case, the sample most likely is a very good match for KL2, but the poor assembly quality made it difficult for Kaptive to determine that automatically.
 
-Alternatively, this example may represent an insertion sequence variant of the KL2 locus e.g. if an insertion sequence (a mobile genetic element) has inserted within KL2-CDS17-manB causing a gene interruption. Since the insertion sequences are often present in multiple copies in a genome, they usually cause assembly fragmentation. Depending on your specific analysis question, you may be happy to simply assign this assembly as a match to KL2 (e.g. if your question is around K locus epidemiology), or you may wish to distinguish it is an insertion sequence variant (e.g. if your goal is to predict serotypes, for which the impact of such an insertion may or may not be known). 
+Alternatively, this example may represent an insertion sequence variant of the KL2 locus e.g. if an insertion sequence (a mobile genetic element) has inserted within _manB_ causing a gene interruption. Since insertion sequences are often present in multiple copies in a genome, they usually cause assembly fragmentation. 
+
+Depending on your specific analysis question, you may be happy to simply assign this assembly as a match to KL2 (e.g. if your question is around K locus epidemiology), or you may wish to distinguish it is an insertion sequence variant (e.g. if your goal is to predict serotypes, for which the impact of such an insertion may or may not be known). 
 
 ## 'Low' and 'None' confidence matches
 
