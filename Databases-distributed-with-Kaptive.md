@@ -6,7 +6,7 @@ We are always keen to expand the utility of Kaptive for the research community, 
 
 * [_Klebsiella_ K locus databases](#klebsiella-k-locus-databases)
 * [_Klebsiella_ O locus database](#klebsiella-o-locus-database)
-* [_Acinetobacter baumannii_ K and OC locus databases](#acinetobacter-baumanii-k-and-oc-locus-databases)
+* [_Acinetobacter baumannii_ K and OC locus databases](https://github.com/katholt/Kaptive/wiki/Databases-distributed-with-Kaptive#acinetobacter-baunannii-k-and-oc-locus-databases)
 
 ## _Klebsiella_ K locus databases
 
