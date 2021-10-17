@@ -26,8 +26,8 @@ We recommend screening your data with the primary reference database first to fi
 WARNING: If you use the variant database please inspect your results carefully and decide for yourself what constitutes a confident match! Kaptive is not optimised for accurate variant detection. 
 
 Database versions:
-* Kaptive releases v0.5.1 and below include the original _Klebsiella_ K locus databases, as described in [Wyres, K. et al. Microbial Genomics (2016).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
-* Kaptive v0.6.0 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL162-KL165) in this [paper](https://www.biorxiv.org/content/10.1101/557785v1).
+* Kaptive releases v0.5.1 and below include the original _Klebsiella_ K locus databases, as described in [Wyres, K. et al. Microbial Genomics 2016.](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
+* Kaptive v0.6.0 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL162-KL165) in [Wyres et al. Genome Medicine 2020](https://pubmed.ncbi.nlm.nih.gov/31948471/).
 * Kaptive v0.7.1 and above contain updated versions of the KL53 and KL126 loci (see table below for details). The updated KL126 locus sequence is described in [McDougall, F. et al. Research in Microbiology 2021](https://pubmed.ncbi.nlm.nih.gov/34506927/).
 * Kaptive v0.7.2 and above include a novel primary _Klebsiella_ K locus reference defined on the basis of gene content (KL166), which will be described in Li, M. et al. 2021. Characterization of clinically isolated hypermucoviscous _Klebsiella pneumoniae_ in Japan. _In prep._
 * Kaptive v0.7.3 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL167-KL170), which will be described in Gorrie, C. et al. 2021. Opportunity and diversity: A year of _Klebsiella pneumoniae_ infections in hospital. _In prep._
@@ -55,32 +55,30 @@ Database versions:
 * Kaptive v2.0 (COMING SOON) and above include a novel O locus reference (O1/O2v3) and updated 'Extra genes' for prediction of O1 and O2 antigen (sub)types, as shown in the table below and described in Lam, M.M.C et al. 2021. Kaptive 2.0: updated capsule and LPS locus typing for the _Klebsiella pneumoniae_ species complex. _In prep._
 
 Genetic determinants of O1 and O2 outer LPS antigens as reported in Kaptive:
+| O locus | Extra genes         | Kaptive < v2.0 (locus<sup>a</sup>)   | Kaptive v2.0+ (locus<sup>a</sup>) | Kaptive v2.0+ (type<sup>b</sup>)                   |
+| ------- | ------------------- | ------- | ------- | --------------------- |
+| O1/O2v1 | none                | O2v1    | O1/O2v1 | O2a                   |
+| O1/O2v2 | none                | O2v2    | O1/O2v2 | O2afg                 |
+| O1/O2v3 | none                | Na      | O1/O2v3 | O2a                   |
+| O1/O2v1 | _wbbYZ<sup>c</sup>_ | O1v1    | O1/O2v1 | O1                    |
+| O1/O2v2 | _wbbYZ<sup>c</sup>_ | O1v2    | O1/O2v2 | O1                    |
+| O1/O2v3 | _wbbYZ<sup>c</sup>_ | Na      | O1/O2v3 | O1                    |
+| O1/O2v1 | _wbbY_ OR _wbbZ_    | O1/O2v1 | Na      | Na                    |
+| O1/O2v2 | _wbbY_ OR _wbbZ_    | O1/O2v2 | Na      | Na                    |
+| O1/O2v3 | _wbbY_ OR _wbbZ_    | Na      | Na      | Na                    |
+| O1/O2v1 | _wbmVW_             | Na      | O1/O2v1 | O2ac                  |
+| O1/O2v2 | _wbmVW_             | Na      | O1/O2v2 | O2ac                  |
+| O1/O2v3 | _wbmVW_             | Na      | O1/O2v3 | O2ac                  |
+| O1/O2v1 | _gmlABD_            | Na      | O1/O2v1 | O2aeh                 |
+| O1/O2v2 | _gmlABD_            | Na      | O1/O2v2 | O2aeh                 |
+| O1/O2v3 | _gmlABD_            | Na      | O1/O2v3 | O2aeh                 |
+| O1/O2v1 | _wbbY_ AND _wbmVW_  | Na      | O1/O2v1 | O1 (O2ac)<sup>d</sup> |
+| O1/O2v2 | _wbbY_ AND _wbmVW_  | Na      | O1/O2v2 | O1 (O2ac)<sup>d</sup> |
+| O1/O2v3 | _wbbY_ AND _wbmVW_  | Na      | O1/O2v3 | O1 (O2ac)<sup>d</sup> |
 
-| **O locus**           | **Extra genes**       | **Kaptive <v2.0**    | **Kaptive ≥v2.0** |
-| --------------------- | --------------------- | -------------------- | ----------------- |
-| **Locus<sup>a</sup>** | **Locus<sup>a</sup>** | **Type<sup>b</sup>** |
-| O1/O2v1               | none                  | O2v1                 | O1/O2v1           | O2a |
-| O1/O2v2               | none                  | O2v2                 | O1/O2v2           | O2afg |
-| O1/O2v3               | none                  | Na                   | O1/O2v3           | O2a |
-| O1/O2v1               | _wbbYZ<sup>c</sup>_   | O1v1                 | O1/O2v1           | O1 |
-| O1/O2v2               | _wbbYZ<sup>c</sup>_   | O1v2                 | O1/O2v2           | O1 |
-| O1/O2v3               | _wbbYZ<sup>c</sup>_   | Na                   | O1/O2v3           | O1 |
-| O1/O2v1               | _wbbY_ OR _wbbZ_      | O1/O2v1              | Na                | Na |
-| O1/O2v2               | _wbbY_ OR _wbbZ_      | O1/O2v2              | Na                | Na |
-| O1/O2v3               | _wbbY_ OR _wbbZ_      | Na                   | Na                | Na |
-| O1/O2v1               | _wbmVW_               | Na                   | O1/O2v1           | O2ac |
-| O1/O2v2               | _wbmVW_               | Na                   | O1/O2v2           | O2ac |
-| O1/O2v3               | _wbmVW_               | Na                   | O1/O2v3           | O2ac |
-| O1/O2v1               | _gmlABD_              | Na                   | O1/O2v1           | O2aeh |
-| O1/O2v2               | _gmlABD_              | Na                   | O1/O2v2           | O2aeh |
-| O1/O2v3               | _gmlABD_              | Na                   | O1/O2v3           | O2aeh |
-| O1/O2v1               | _wbbY_ AND _wbmVW_    | Na                   | O1/O2v1           | O1 (O2ac)<sup>d</sup> |
-| O1/O2v2               | _wbbY_ AND _wbmVW_    | Na                   | O1/O2v2           | O1 (O2ac)<sup>d</sup> |
-| O1/O2v3               | _wbbY_ AND _wbmVW_    | Na                   | O1/O2v3           | O1 (O2ac)<sup>d</sup> |
-
-<sup>a</sup> as reported in the ‘Best match locus’ column in the Kaptive output
-<sup>b</sup> predicted antigenic serotype reported in the ‘Best match type’ column in the Kaptive output (v2.0 and above)
-<sup>c</sup> Kaptive v2.0 and above check only for wbbY. 
+<sup>a</sup> as reported in the ‘Best match locus’ column in the Kaptive output; 
+<sup>b</sup> predicted antigenic serotype reported in the ‘Best match type’ column in the Kaptive output (v2.0 and above); 
+<sup>c</sup> Kaptive v2.0 and above check only for wbbY;  
 Na- not applicable
 
 ## _Acinetobacter baunannii_ K and OC locus databases
@@ -91,4 +89,4 @@ The _A. baumannii_ OC (lipooligosaccharide outer core) locus reference database 
 WARNING: These databases have been developed and tested specifically for _A. baumannii_ and may not be suitable for screening other _Acinetobacter_ species. You can check that your assembly is a true _A. baumannii_ by screening for the _oxaAB_ gene e.g. using blastn.
 
  Database versions:
-* Kaptive v0.7.0 and above include the original _A. baumannii_ K and OC locus databases, as described in [Wyres, KL. et al. Microbial Genomics, 2020.](https://doi.org/10.1099/mgen.0.000339)
+* Kaptive v0.7.0 and above include the original _A. baumannii_ K and OC locus databases, as described in [Wyres, KL. et al. Microbial Genomics 2020](https://doi.org/10.1099/mgen.0.000339).
