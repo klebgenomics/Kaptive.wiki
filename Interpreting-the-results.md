@@ -73,7 +73,7 @@ Assembly | Best match locus | Best match type | Confidence | Problems | Coverage
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 assembly_6 | KL116 | unknown | Low | ?- | 92.26% | 99.98% | n/a | 18 / 21 (85.7%) | ... | ... | 0 |  | 0 |  | 2 | ...
 
-In this example the assembly has a reasonable coverage match to the KL116 locus with high identity, but 3 genes are missing and the locus was not found in a single piece in the assembly (`?` in the problems column). This may be because the assembly is fragmented due to sequencing depth and/or assembly problems, or it may be because the assembly doesn't carry a true match to the KL116 locus. There is no way to distinguish these possibilities without further investigation outside of Kaptive. 
+In this example the assembly has a reasonable coverage match to the KL116 locus with high identity, but 3 genes are missing and the locus was not found in a single piece in the assembly (`?` in the 'Problems' column). This may be because the assembly is fragmented due to sequencing depth and/or assembly problems, or it may be because the assembly doesn't carry a true match to the KL116 locus. There is no way to distinguish these possibilities without further investigation outside of Kaptive. 
 
 
 #### Example 7
