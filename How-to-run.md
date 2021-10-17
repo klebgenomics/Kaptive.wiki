@@ -25,7 +25,7 @@ For each input assembly file, Kaptive will identify the closest known locus type
 
 It generates the following output files:
 * A FASTA file for each input assembly with the nucleotide sequences matching the closest locus
-* A table summarising the results for all input assemblies
+* A table and a JSON file summarising the results for all input assemblies
 
 Character codes in the output indicate problems with the locus match:
 * `?` = the match was not in a single piece, possible due to a poor match or discontiguous assembly.
