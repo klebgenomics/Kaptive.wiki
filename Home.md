@@ -19,4 +19,5 @@ Lists of papers describing each of the individual _A. baumannii_ reference loci 
 
 GNU General Public License, version 3
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.495263.svg)](https://doi.org/10.5281/zenodo.495263)
+[![DOI](https://zenodo.org/badge/60247148.svg)](https://zenodo.org/badge/latestdoi/60247148)
+
