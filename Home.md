@@ -4,14 +4,17 @@ Kaptive reports information about surface polysaccharide loci for _Klebsiella pn
 
 ## Citation
 
-If you use Kaptive and/or the _Klebsiella_ K locus database in your research, please cite this paper:
-[Identification of _Klebsiella_ capsule synthesis loci from whole genome data. Microbial Genomics (2016).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
+If you use Kaptive and the _Klebsiella_ K or O locus databases in your research, please cite these papers:
 
-If you use [Kaptive Web](http://kaptive.holtlab.net/) and/or the _Klebsiella_ O locus database in your research, please cite this paper:
-[Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. Journal of Clinical Microbiology (2018).](http://jcm.asm.org/content/56/6/e00197-18)
+* [Identification of _Klebsiella_ capsule synthesis loci from whole genome data. _Microbial Genomics_ (2016).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
+
+* [Kaptive 2.0: updated capsule and LPS locus typing for the _Klebsiella pneumoniae_ species complex. _BioRxiv_ (2022).](https://www.biorxiv.org/content/10.1101/2021.11.05.467534v2)
+
+If you use [Kaptive Web](http://kaptive.holtlab.net/), please cite this paper:
+[Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
 
 If you use the _A. baumannii_ K or OC locus database(s) in your research please cite this paper:
-[Identification of _Acinetobacter baumannii_ loci for capsular polysaccharide (KL) and lipooligosaccharide outer core (OCL) synthesis in genome assemblies using curated reference databases compatible with Kaptive. Microbial Genomics (2020).](https://doi.org/10.1099/mgen.0.000339)  
+[Identification of _Acinetobacter baumannii_ loci for capsular polysaccharide (KL) and lipooligosaccharide outer core (OCL) synthesis in genome assemblies using curated reference databases compatible with Kaptive. _Microbial Genomics_ (2020).](https://doi.org/10.1099/mgen.0.000339)  
 Lists of papers describing each of the individual _A. baumannii_ reference loci can be found [here](https://github.com/katholt/Kaptive/tree/master/extras).
 
 
