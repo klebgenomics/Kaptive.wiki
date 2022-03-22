@@ -8,7 +8,7 @@ If you use Kaptive and the _Klebsiella_ K or O locus databases in your research,
 
 * [Identification of _Klebsiella_ capsule synthesis loci from whole genome data. _Microbial Genomics_ (2016).](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
 
-* [Kaptive 2.0: updated capsule and LPS locus typing for the _Klebsiella pneumoniae_ species complex. _BioRxiv_ (2022).](https://www.biorxiv.org/content/10.1101/2021.11.05.467534v2)
+* [Kaptive 2.0: updated capsule and LPS locus typing for the _Klebsiella pneumoniae_ species complex. _Microbial Genomics_ (2022).](https://doi.org/10.1099/mgen.0.000800)
 
 If you use [Kaptive Web](http://kaptive.holtlab.net/), please cite this paper:
 [Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
