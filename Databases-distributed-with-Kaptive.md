@@ -86,8 +86,30 @@ Na- not applicable
 The _A. baumannii_ K (capsule) locus reference database (`Acinetobacter_baumannii_k_locus_primary_reference.gbk`) contains annotated sequences for 241 distinct K loci.
 The _A. baumannii_ OC (lipooligosaccharide outer core) locus reference database (`Acinetobacter_baumannii_OC_locus_primary_reference.gbk`) contains annotated sequences for 12 distinct OC loci.
 
+
+
 WARNING: These databases have been developed and tested specifically for _A. baumannii_ and may not be suitable for screening other _Acinetobacter_ species. You can check that your assembly is a true _A. baumannii_ by screening for the _oxaAB_ gene e.g. using blastn.
 
  Database versions:
 * Kaptive v0.7.0 and above include the original _A. baumannii_ K and OC locus databases, as described in [Wyres, KL. et al. Microbial Genomics 2020](https://doi.org/10.1099/mgen.0.000339).
 * Kaptive v2.0.1 and above include 149 novel primary _A. baumannii_ K locus references as described in Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. _In prep._
+
+Kaptive v2.0.2 and above also include special logic parameters that enable prediction of the capsule polysaccharide type based on KL or the detected combination of a specific KL with 'extra genes' elsewhere in the chromosome as indicated in the table below. 
+
+|K locus  |Extra genes |K type |
+|:----|:----|:----|
+|KL1 |None |K1 |
+|KL1 |wzy-GI1,atr25-GI |K1-Wzy/Atr25-GI1 |
+|KL1 |wzy-GI1 |K1-Wzy-GI1 |
+|KL1 |atr25-GI1 |K1-Atr25-GI |
+|KL5 |None |K5 |
+|KL5 |atr30-Ph |K5-Atr30-Ph |
+|KL19 |None |unknown (KL19) |
+|KL19 |wzy-GI1,atr25-GI |K19-Wzy/Atr25-GI1 |
+|KL19 |wzy-GI1 |K19-Wzy-GI1 |
+|KL24 |None |unknown (KL24) |
+|KL24 |wzy-GI2 |K24-Wzy-GI2 |
+|KL46 |None |K46 |
+|KL46 |atr29-Ph |K46-Atr29-Ph |
+|KL127 |None |K127 |
+|KL127 |wzy-Ph1 |K127-Wzy-Ph1 |
