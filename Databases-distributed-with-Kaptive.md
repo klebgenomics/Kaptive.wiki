@@ -30,7 +30,7 @@ Database versions:
 * Kaptive v0.6.0 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL162-KL165) in [Wyres et al. Genome Medicine 2020](https://pubmed.ncbi.nlm.nih.gov/31948471/).
 * Kaptive v0.7.1 and above contain updated versions of the KL53 and KL126 loci (see table below for details). The updated KL126 locus sequence is described in [McDougall, F. et al. Research in Microbiology 2021](https://pubmed.ncbi.nlm.nih.gov/34506927/).
 * Kaptive v0.7.2 and above include a novel primary _Klebsiella_ K locus reference defined on the basis of gene content (KL166), described in [Le, MN. et al. Microbial Genomics 2022](https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000827).
-* Kaptive v0.7.3 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL167-KL170), described in [Gorrie, C. et al. medRXiv 2022.](https://www.medrxiv.org/content/10.1101/2021.12.02.21267161v1)
+* Kaptive v0.7.3 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL167-KL170), described in [Gorrie, C. et al. Nature Communications 2022.](https://www.nature.com/articles/s41467-022-30717-6)
 * Kaptive v2.0 and above include 16 novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL171-KL186) and described in [Lam, M.M.C et al. Microbial Genomics 2022.](https://doi.org/10.1099/mgen.0.000800)
 
 Changes to the _Klebsiella_ K locus primary reference database:
