@@ -29,9 +29,9 @@ Database versions:
 * Kaptive releases v0.5.1 and below include the original _Klebsiella_ K locus databases, as described in [Wyres, K. et al. Microbial Genomics 2016.](http://mgen.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000102)
 * Kaptive v0.6.0 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL162-KL165) in [Wyres et al. Genome Medicine 2020](https://pubmed.ncbi.nlm.nih.gov/31948471/).
 * Kaptive v0.7.1 and above contain updated versions of the KL53 and KL126 loci (see table below for details). The updated KL126 locus sequence is described in [McDougall, F. et al. Research in Microbiology 2021](https://pubmed.ncbi.nlm.nih.gov/34506927/).
-* Kaptive v0.7.2 and above include a novel primary _Klebsiella_ K locus reference defined on the basis of gene content (KL166), described in Li, M. et al. 2021. Characterization of clinically isolated hypermucoviscous _Klebsiella pneumoniae_ in Japan. _In press._
+* Kaptive v0.7.2 and above include a novel primary _Klebsiella_ K locus reference defined on the basis of gene content (KL166), described in [Le, MN. et al. Microbial Genomics 2022](https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000827).
 * Kaptive v0.7.3 and above include four novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL167-KL170), described in [Gorrie, C. et al. medRXiv 2022.](https://www.medrxiv.org/content/10.1101/2021.12.02.21267161v1)
-* Kaptive v2.0 and above include 16 novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL171-KL186) and described in [Lam, M.M.C et al. 2021. Microbial Genomics 2022.](https://doi.org/10.1099/mgen.0.000800)
+* Kaptive v2.0 and above include 16 novel primary _Klebsiella_ K locus references defined on the basis of gene content (KL171-KL186) and described in [Lam, M.M.C et al. Microbial Genomics 2022.](https://doi.org/10.1099/mgen.0.000800)
 
 Changes to the _Klebsiella_ K locus primary reference database:
 
@@ -92,9 +92,8 @@ WARNING: These databases have been developed and tested specifically for _A. bau
 
  Database versions:
 * Kaptive v0.7.0 and above include the original _A. baumannii_ K and OC locus databases, as described in [Wyres, KL. et al. Microbial Genomics 2020](https://doi.org/10.1099/mgen.0.000339).
-* Kaptive v2.0.1 and above include 149 novel primary _A. baumannii_ K locus references as described in Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. _In prep._
-
-Kaptive v2.0.2 and above also include special logic parameters that enable prediction of the capsule polysaccharide type based on KL or the detected combination of a specific KL with 'extra genes' elsewhere in the chromosome as indicated in the table below. 
+* Kaptive v2.0.1 and above include 149 novel primary _A. baumannii_ K locus references as described in [Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. bioRxiv](https://doi.org/10.1101/2022.05.19.492579).
+* Kaptive v2.0.2 and above include special logic parameters that enable prediction of the capsule polysaccharide type based on KL or the detected combination of a specific KL with 'extra genes' elsewhere in the chromosome as indicated in the table below and described in [Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. bioRxiv](https://doi.org/10.1101/2022.05.19.492579).
 
 |K locus  |Extra genes |K type |
 |:----|:----|:----|
