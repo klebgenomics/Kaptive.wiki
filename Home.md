@@ -13,8 +13,9 @@ If you use Kaptive and the _Klebsiella_ K or O locus databases in your research,
 If you use [Kaptive Web](http://kaptive.holtlab.net/), please cite this paper:
 [Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
 
-If you use the _A. baumannii_ K or OC locus database(s) in your research please cite this paper:
-[Identification of _Acinetobacter baumannii_ loci for capsular polysaccharide (KL) and lipooligosaccharide outer core (OCL) synthesis in genome assemblies using curated reference databases compatible with Kaptive. _Microbial Genomics_ (2020).](https://doi.org/10.1099/mgen.0.000339)  
+If you use the _A. baumannii_ K or OC locus database(s) in your research please cite these papers:
+[Identification of _Acinetobacter baumannii_ loci for capsular polysaccharide (KL) and lipooligosaccharide outer core (OCL) synthesis in genome assemblies using curated reference databases compatible with Kaptive. _Microbial Genomics_ (2020).](https://doi.org/10.1099/mgen.0.000339) 
+[An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. _bioRxiv_ (2022)](https://doi.org/10.1101/2022.05.19.492579) 
 Lists of papers describing each of the individual _A. baumannii_ reference loci can be found [here](https://github.com/katholt/Kaptive/tree/master/extras).
 
 
