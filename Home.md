@@ -2,7 +2,7 @@
 
 Kaptive is a command-line tool that reports information about surface polysaccharide (K and O) synthesis loci for _Klebsiella pneumoniae_ species complex and _Acinetobacter baumannii_ genome assemblies. 
 
-You can also run a graphical version of Kaptive via [this web interface](https://kaptive-web.erc.monash.edu/) ([source code](https://github.com/kelwyres/Kaptive-Web)), which includes a third-party database for _Vibrio parahaemolyticus_ (described in [this preprint](https://www.biorxiv.org/content/10.1101/2021.07.06.451262v2)).
+You can also run a graphical version of Kaptive via [this web interface](https://kaptive-web.erc.monash.edu/) ([source code](https://github.com/kelwyres/Kaptive-Web)), which includes a [third-party database](https://github.com/aldertzomer/vibrio_parahaemolyticus_genomoserotyping) for _Vibrio parahaemolyticus_ (described in [this preprint](https://www.biorxiv.org/content/10.1101/2021.07.06.451262v2)).
 
 ## Citation
 
