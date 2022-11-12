@@ -1,6 +1,8 @@
 <p align="center"><img src="https://github.com/katholt/Kaptive/blob/master/extras/kaptive_logo.png" alt="Kaptive" width="400"></p>
 
-Kaptive reports information about surface polysaccharide loci for _Klebsiella pneumoniae_ species complex and _Acinetobacter baumannii_ genome assemblies. You can also run a graphical version of Kaptive via [this web interface](http://kaptive.holtlab.net/) ([source code](https://github.com/kelwyres/Kaptive-Web)).
+Kaptive is a command-line tool that reports information about surface polysaccharide (K and O) synthesis loci for _Klebsiella pneumoniae_ species complex and _Acinetobacter baumannii_ genome assemblies. 
+
+You can also run a graphical version of Kaptive via [this web interface](https://kaptive-web.erc.monash.edu/) ([source code](https://github.com/kelwyres/Kaptive-Web)), which includes a third-party database for _Vibrio parahaemolyticus_ (described in [this preprint](https://www.biorxiv.org/content/10.1101/2021.07.06.451262v2)).
 
 ## Citation
 
@@ -10,7 +12,7 @@ If you use Kaptive and the _Klebsiella_ K or O locus databases in your research,
 
 * [Kaptive 2.0: updated capsule and LPS locus typing for the _Klebsiella pneumoniae_ species complex. _Microbial Genomics_ (2022).](https://doi.org/10.1099/mgen.0.000800)
 
-If you use [Kaptive Web](http://kaptive.holtlab.net/), please cite this paper:
+If you use [Kaptive Web](https://kaptive-web.erc.monash.edu/), please cite this paper:
 [Kaptive Web: user-friendly capsule and lipopolysaccharide serotype prediction for _Klebsiella_ genomes. _Journal of Clinical Microbiology_ (2018).](http://jcm.asm.org/content/56/6/e00197-18)
 
 If you use the _A. baumannii_ K or OC locus database(s) in your research please cite these papers:
