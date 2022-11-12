@@ -2,11 +2,14 @@ Kaptive is distributed with databases for detection of _Klebsiella pneumoniae_ s
 
 The existing databases were developed and curated by [Kelly Wyres](https://holtlab.net/kelly-wyres/) (_Klebsiella_) and [Johanna Kenyon](https://research.qut.edu.au/infectionandimmunity/projects/bacterial-polysaccharide-research/) (_A. baumannii_).
 
-We are always keen to expand the utility of Kaptive for the research community, so if you have created a database that you feel will be useful for others and you are willing to share this resource, please get in touch via the [issues page](https://github.com/katholt/Kaptive/issues) or [email](mailto:kaptive.typing@gmail.com). Similarly, if you have identified new locus variants not currently in the existing databases, please let us know!
-
 * [_Klebsiella_ K locus databases](#klebsiella-k-locus-databases)
 * [_Klebsiella_ O locus database](#klebsiella-o-locus-database)
 * [_Acinetobacter baumannii_ K and OC locus databases](https://github.com/katholt/Kaptive/wiki/Databases-distributed-with-Kaptive#acinetobacter-baunannii-k-and-oc-locus-databases)
+
+A third-party Kaptive database is available for _Vibrio parahaemolyticus_ K and O loci [here](https://github.com/aldertzomer/vibrio_parahaemolyticus_genomoserotyping), created by Aldert Zomer and team (see [preprint](https://doi.org/10.1101/2021.07.06.451262)). The database can be downloaded [here](https://github.com/aldertzomer/vibrio_parahaemolyticus_genomoserotyping) and used as input to command-line Kaptive, it is also available in the online tool [Kaptive-Web](https://kaptive-web.erc.monash.edu/) along with our _Klebsiella_ and _A. baumannii_ databases.
+
+We are always keen to expand the utility of Kaptive for the research community, so if you have created a database that you feel will be useful for others and you are willing to share this resource, please get in touch via the [issues page](https://github.com/katholt/Kaptive/issues) or [email](mailto:kaptive.typing@gmail.com). Similarly, if you have identified new locus variants not currently in the existing databases, please let us know!
+
 
 ## _Klebsiella_ K locus databases
 
