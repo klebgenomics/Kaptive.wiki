@@ -87,7 +87,7 @@ Na- not applicable
 ## _Acinetobacter baunannii_ K and OC locus databases
 
 The _A. baumannii_ K (capsule) locus reference database (`Acinetobacter_baumannii_k_locus_primary_reference.gbk`) contains annotated sequences for 241 distinct K loci.
-The _A. baumannii_ OC (lipooligosaccharide outer core) locus reference database (`Acinetobacter_baumannii_OC_locus_primary_reference.gbk`) contains annotated sequences for 12 distinct OC loci.
+The _A. baumannii_ OC (lipooligosaccharide outer core) locus reference database (`Acinetobacter_baumannii_OC_locus_primary_reference.gbk`) contains annotated sequences for 22 distinct OC loci.
 
 
 
@@ -95,8 +95,9 @@ WARNING: These databases have been developed and tested specifically for _A. bau
 
  Database versions:
 * Kaptive v0.7.0 and above include the original _A. baumannii_ K and OC locus databases, as described in [Wyres, KL. et al. Microbial Genomics 2020](https://doi.org/10.1099/mgen.0.000339).
-* Kaptive v2.0.1 and above include 149 novel primary _A. baumannii_ K locus references as described in [Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. Microbial Genomics(https://doi.org/10.1099/mgen.0.000878).
-* Kaptive v2.0.2 and above include special logic parameters that enable prediction of the capsule polysaccharide type based on KL or the detected combination of a specific KL with 'extra genes' elsewhere in the chromosome as indicated in the table below and described in [Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. Microbial Genomics](https://doi.org/10.1099/mgen.0.000878).
+* Kaptive v2.0.1 and above include 149 novel primary _A. baumannii_ K locus references as described in Cahill, S.M. et al. 2022. An update to the database for _Acinetobacter baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. [Microbial Genomics](https://doi.org/10.1099/mgen.0.000878).
+* Kaptive v2.0.2 and above include special logic parameters that enable prediction of the capsule polysaccharide type based on KL or the detected combination of a specific KL with 'extra genes' elsewhere in the chromosome as indicated in the table below and described in Cahill, S.M. et al. 2022. An update to the database for _A. baumannii_ capsular polysaccharide locus typing extends the extensive and diverse repertoire of genes found at and outside the K locus. [Microbial Genomics](https://doi.org/10.1099/mgen.0.000878).
+* Kaptive v2.0.5 and above includes a further 10 _A. baumannii_ OC locus references (OCL13-OCL22) as described in Sorbello, B. et al. Identification of further variation at the lipooligosaccharide outer core locus in _Acinetobacter baumannii_ genomes and extension of the OCL reference sequence database for Kaptive. _In prep_.
 
 |K locus  |Extra genes |K type |
 |:----|:----|:----|
