@@ -22,6 +22,12 @@ If you use the _A. baumannii_ K or OC locus database(s) in your research please 
 
 Lists of papers describing each of the individual _A. baumannii_ reference loci can be found [here](https://github.com/katholt/Kaptive/tree/master/extras).
 
+## Tutorial 
+A step-by-step tutorial is available at [bit.ly/kaptive-workshop](bit.ly/kaptive-workshop), covering: 
+* Kaptive's features and their scientific rationale
+* How to run Kaptive 
+* Examples, illustrating how to run and interpret results
+* Further investigations (e.g. exploring novel loci, IS insertions)
 
 ## License
 
